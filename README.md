@@ -17,15 +17,11 @@
 </td>
 
 <td width="35%" valign="middle" align="center">
-
-<img src="https://avatars.githubusercontent.com/u/169734415?u=3f64cfc25eccae2ed937dd3b5f48101408dca74b&amp;v=4" width="380" alt="palimi742 GitHub avatar" />
-
+  <img src="./luffy.gif" width="380" alt="Luffy" />
 </td>
 
 </tr>
 </table>
-
-<h2 data-importer="text" align="left"></h2>
 
 ###
 
