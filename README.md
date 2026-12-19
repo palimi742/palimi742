@@ -5,7 +5,7 @@
 
 <td width="65%" valign="middle">
 
-<h1>palimi742</h1>
+<h1>palimi</h1>
 
 <h3>Trying to build something.</h3>
 
