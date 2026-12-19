@@ -11,7 +11,6 @@
 
 <br>
 
-<a target="_blank" href="https://github.com/palimi742"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="88" /></a>
 <a target="_blank" href="https://christianpalomo.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" height="88" /></a>
 
 </td>
